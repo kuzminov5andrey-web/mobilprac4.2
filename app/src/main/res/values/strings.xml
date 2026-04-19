@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Космический справочник</string>
+    <string name="check_status">Проверить связь</string>
+    <string name="planet_info_template">Информация о планете %1$s: Описание находится в бортовом журнале.</string>
+    <string name="signal_received">Связь установлена!\nТекущее время: %1$s</string>
+    <string name="solar_system">Солнечная система</string>
+    <string name="select_planet">Выберите планету</string>
+</resources>
